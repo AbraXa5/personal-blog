@@ -34,6 +34,11 @@ hugo new --kind htb blog/htb-<box-name>
 - Set build config framework as hugo
 - Build system version set to 3 for production and preview
 
+## December 2026 Update
+
+- Bump Hugo version to 0.173.1 and Congo to v2.14.0 (needs Hugo 0.158.0 or later)
+- Set `HUGO_VERSION` to `0.173.1` in Cloudflare Pages, for production and preview, before deploying this
+
 ## ToDo
 
 - [ ] Migrate from [pages to workers](https://developers.cloudflare.com/workers/static-assets/migration-guides/migrate-from-pages/)
