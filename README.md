@@ -38,6 +38,7 @@ hugo new --kind htb blog/htb-<box-name>
 
 - Bump Hugo version to 0.173.1 and Congo to v2.14.0 (needs Hugo 0.158.0 or later)
 - Set `HUGO_VERSION` to `0.173.1` in Cloudflare Pages, for production and preview, before deploying this
+- Override `sharing-links.html` until Congo has a release that works with Hugo 0.173: v2.14.0 still reads `site.Data`, which Hugo removed
 
 ## ToDo
 
